@@ -8,3 +8,7 @@ def sub(a, b):
 
 def mul(a, b):
     return a * b
+
+
+def get_palindrome(text):
+    return text == text[::-1]
